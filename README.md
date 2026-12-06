@@ -56,6 +56,15 @@ in this directory; `make` calls it through `nix develop`.  There is no
 computational or formal artifact: every claim in the note is proved in the
 text.
 
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with proof
+exploration, literature research, exact computation, verification, and
+manuscript drafting and revision. The author checked the resulting arguments,
+computations, code, and cited sources, reviewed and edited all AI-assisted
+material, and assumes responsibility for all content.
+
 ## License
 
 The contents of this repository are licensed under CC BY 4.0; see `LICENSE`.
