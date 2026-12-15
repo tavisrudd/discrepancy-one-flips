@@ -4,7 +4,7 @@
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](discrepancy_one_flips.pdf)
+[**Open the paper (PDF) →**](https://tavisrudd.github.io/discrepancy-one-flips/discrepancy_one_flips.pdf)
 
 **Title:** *Standard flips of discrepancy one: extremal `J`-normalization and
 the Meijer aperture at `nu = 1`.*
