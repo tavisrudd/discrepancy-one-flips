@@ -1,0 +1,55 @@
+{
+ "context": "A [standard flip](term:standard-flip) replaces one projective bundle inside a smooth variety by another. Shen and Shoemaker describe how the quantum cohomology of the larger side splits, starting from an explicit series. They prove their formula when the ranks \\(r>s\\) of the two bundles differ by more than one. For \\(r=s+1\\) a remark in their paper says that the series has the wrong shape, and a later expansion is stated only for a larger difference. This paper shows that for \\(r=s+1\\) and \\(s\\ge1\\) the series is already correct. It also shows that the expansion still holds, but on a narrower sector of directions than the printed formula would give.",
+ "figure": {
+  "title": "How high can one term reach?",
+  "text": "The series has the right shape if its terms with \\(d\\ge1\\) contain only negative powers of \\(z\\). A term that reaches \\(z^{0}\\) would call for a [mirror map](term:mirror-map). Start with a blow-up along a centre of codimension two and the term with \\(d=1\\). If every factor contained \\(z\\), this term could reach \\(z^{0}\\). Predict how the factor without \\(z\\) changes the count. Then set \\(s\\) to 0."
+ },
+ "results": [
+  [
+   "thm:normalization",
+   "For ranks r = s + 1 with s ≥ 1, every term of the series with d ≥ 1 has only negative powers of z, and the series equals the extremal J-function of the local model. This also holds equivariantly. Quantum multiplication by the first Chern class has one nonzero eigenvalue, (−1)ˢq. Only curves in the fibres of the projective bundle are counted."
+  ],
+  [
+   "thm:aperture",
+   "For the same ranks, the two asymptotic expansions of Shen and Shoemaker hold on open sectors that reach 3π/2 to each side of a central ray. For the ray of the nonzero eigenvalue the printed formula would give 2π, more than the underlying theorem supplies. The other ray is called the tame ray. For each of the two decompositions of X, numbered by k = 0 and k = 1, the sectors overlap in an angle of 2π."
+  ]
+ ],
+ "matters": [
+  "With both steps in place, the [theorems of Shen and Shoemaker](result:cor:repaired) on eigenvalues and on asymptotic classes hold for every standard flip with \\(r=s+1\\) and \\(s\\ge1\\). This includes every blow-up of a smooth projective variety along a smooth centre of codimension two.",
+  "Counting powers of \\(z\\) is not enough. The series must also be a point of Givental’s cone. Shen and Shoemaker state this in a remark, but the reason they give rests in part on a lemma that already assumes the formula. The paper therefore [proves it for split bundles](result:lem:cone) and [deduces the formula for all others](result:lem:split-reduction).",
+  "The condition \\(s\\ge1\\) cannot be dropped. For \\((r,s)=(1,0)\\) the term with \\(d=1\\) [does reach \\(z^{0}\\)](result:rem:boundary). There the fibres are points and contain no line, so this is a degenerate case and not a missing flip."
+ ],
+ "terms": {
+  "standard-flip": {
+   "title": "Standard flip",
+   "text": "Inside a smooth projective variety \\(X\\) lies a projective bundle \\(F=\\PP(V)\\) over a smooth base \\(Z\\), where \\(V\\) has rank \\(r\\). Its normal bundle is a second bundle \\(V'\\) of rank \\(s\\) on \\(Z\\), pulled back and twisted by \\(\\mathcal O(-1)\\). Blow up \\(F\\) and contract the exceptional divisor in the other direction. This gives \\(X'\\), which contains \\(\\PP(V')\\) instead. For \\(s=1\\) the variety \\(X\\) is a blow-up along \\(Z\\). The difference \\(r-s\\) of the ranks is called the discrepancy.",
+   "pictures": [
+    {
+     "image": "terms/point-blow-up.svg",
+     "title": "The smallest case: a point on a surface",
+     "alt": "On the right five blue lines cross at one rust-coloured point named Z. On the left five blue lines cross a vertical rust-coloured curve named F at five different heights. An arrow named p leads from left to right.",
+     "caption": "Schematic picture for \\((r,s)=(2,1)\\) with \\(Z\\) a point. The map \\(p\\) contracts the curve \\(F\\) to \\(Z\\). Lines with different directions at \\(Z\\) meet \\(F\\) in different points."
+    }
+   ],
+   "more": {
+    "text": "Flips in birational geometry on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flip_(mathematics)"
+   }
+  },
+  "mirror-map": {
+   "title": "Mirror map",
+   "text": "The \\(J\\)-function collects counts of rational curves. Its expansion begins with \\(z\\) times the unit class, then the parameter, then negative powers of \\(z\\). Other points of Givental’s cone can begin in the same way with a different coefficient at \\(z^{0}\\). Such a point is the \\(J\\)-function at that other parameter. The change from the old parameter to the new one is the mirror map. If the coefficient at \\(z^{0}\\) is the parameter itself, nothing has to be changed.",
+   "pictures": [],
+   "more": {
+    "text": "Quantum cohomology on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quantum_cohomology"
+   }
+  }
+ },
+ "related": [
+  {
+   "paper": "cubic-stabilization-m1",
+   "relation": "There a theorem of Iritani on how quantum cohomology changes under a blow-up is used to exclude rational parametrizations. Here blow-ups along centres of codimension two are the first case of the repaired theorems."
+  }
+ ]
+}

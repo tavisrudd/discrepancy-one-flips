@@ -1,0 +1,1245 @@
+% Scoped symbol definitions for "Standard Flips of Discrepancy One".
+
+% --- Section 1 ---
+\ReaderSymbol{sec:introduction}{X}
+  {Variety of the flip}{Smooth projective variety}
+  {The side of the flip that contains $F$. Its quantum cohomology is studied.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{X'}
+  {Other side of the flip}{Smooth projective variety}
+  {It contains $F'$ in codimension $r$. For $s=0$ it is empty.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{p}
+  {Contraction}{Birational morphism $X\to\bar X$}
+  {It is an isomorphism away from $F$ and maps $F$ onto $Z$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\bar X}
+  {Contracted variety}{Smooth projective variety}
+  {The target of $p$. It contains $Z$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{F}
+  {Exceptional locus}{Subvariety of $X$}
+  {The preimage $p^{-1}(Z)$. It is isomorphic to $\PP(V)$ and has codimension $s$ in $X$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{Z}
+  {Base of the flip}{Smooth subvariety of $\bar X$}
+  {The image of $F$ under $p$. The bundles $V$ and $V'$ live on it.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{V}
+  {First bundle}{Vector bundle of rank $r$ on $Z$}
+  {Its projective bundle is the exceptional locus $F$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{V'}
+  {Second bundle}{Vector bundle of rank $s$ on $Z$}
+  {It gives the normal bundle of $F$ in $X$, after a twist by $\mathcal O_{\PP(V)}(-1)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{r}
+  {Rank of V}{Integer greater than $s$}
+  {It is also the codimension of $F'$ in $X'$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{s}
+  {Rank of V′}{Nonnegative integer}
+  {It is also the codimension of $F$ in $X$. The case $s=1$ is a blow-up, and $s=0$ is a projective bundle.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{N_{F|X}}
+  {Normal bundle}{Vector bundle on $F$}
+  {The normal bundle of $F$ in $X$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\pi}
+  {Bundle projection}{Morphism $F\to Z$}
+  {The projection of the projective bundle $F\cong\PP(V)$. A star denotes pullback along it.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\PP}
+  {Projective bundle}{Bundle construction}
+  {$\PP(V)$ has as fibres the projective spaces of dimension $r-1$ of the fibres of $V$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\mathcal O_{\PP(V)}}
+  {Twisting line bundle}{Line bundle on $\PP(V)$}
+  {The number in parentheses is the degree on a line in a fibre.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{E}
+  {Exceptional divisor}{Divisor in $\widehat X$}
+  {It is isomorphic to the fibre product of $\PP(V)$ and $\PP(V')$ over $Z$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{F'}
+  {Other exceptional locus}{Subvariety of $X'$}
+  {It is isomorphic to $\PP(V')$ and has codimension $r$ in $X'$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\widehat X}
+  {Common blow-up}{Smooth projective variety}
+  {The blow-up of $X$ along $F$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\tau}
+  {First blow-down}{Morphism $\widehat X\to X$}
+  {A star denotes pullback along it.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\tau'}
+  {Second blow-down}{Morphism $\widehat X\to X'$}
+  {It contracts $E$ in the other direction. A star denotes pullback along it.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{K_{X}}
+  {Canonical class}{Divisor class}
+  {The canonical class of the variety in the subscript.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{K_{X}}{K_{X'}}
+\ReaderSymbol{sec:introduction}{\nu}
+  {Discrepancy}{Positive integer}
+  {$\nu=r-s$. The paper treats $\nu=1$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{c_{1}}
+  {First Chern class}{Class of degree two}
+  {Of a variety it is the first Chern class of the tangent bundle.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H^{*}}
+  {Cohomology}{Graded ring}
+  {The cohomology ring of the space in parentheses.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\Db}
+  {Derived category}{Triangulated category}
+  {The bounded derived category of coherent sheaves.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{T}
+  {Local model}{Smooth variety}
+  {The total space of the bundle $\pi^{*}V'\otimes\mathcal O_{\PP(V)}(-1)$ over $\PP(V)$. It is not compact for $s\ge1$. For $s=0$ it is $\PP(V)$ itself.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{J}
+  {J-function}{Generating series}
+  {The generating series of genus-zero curve counts whose expansion begins $z\one$ plus the parameter.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{J^{T}}
+  {Extremal J-function}{Series in $q$, $t$ and $z$}
+  {The $J$-function of the local model $T$ after the extremal specialization.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{I}
+  {I-function}{Point of Givental’s cone}
+  {A series on the cone that need not have the form of the $J$-function.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{q}
+  {Extremal variable}{Formal variable}
+  {It records the degree of a curve along the contracted ray.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{t}
+  {Parameter}{Class from $H^{*}(Z)$}
+  {The cohomology class on which the $J$-function depends.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{z}
+  {Expansion variable}{Formal variable}
+  {The $J$-function is expanded in powers of $z$. In the asymptotic statements $z/q$ is a complex number.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{d}
+  {Curve degree}{Nonnegative integer}
+  {It numbers the summands of the series (1). The curve class is $d$ times the class of a line in a fibre.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{m}
+  {Index of a factor}{Integer}
+  {It numbers the factors of each product of the series (1), from $0$ to $d-1$ in the numerator and from $1$ to $d$ in the denominator.}
+  {}
+  {eq:ss35}
+\ReaderSymbol{sec:introduction}{j}
+  {Index of a root}{Integer from $1$ to $s$}
+  {It numbers the Chern roots of $V'$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{i}
+  {Index of a root}{Integer from $1$ to $r$}
+  {It numbers the Chern roots of $V$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\sigma_{j}}
+  {Chern root of V′}{Class of degree two}
+  {The first Chern classes of the line bundles into which $V'$ formally splits, pulled back to $\PP(V)$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{\rho_{i}}
+  {Chern root of V}{Class of degree two}
+  {The first Chern classes of the line bundles into which $V$ formally splits, pulled back to $\PP(V)$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{H}
+  {Hyperplane class}{Class of degree two}
+  {The first Chern class of $\mathcal O_{\PP(V)}(1)$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{\one}
+  {Unit class}{Element of cohomology}
+  {The unit of the cohomology ring.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{O}
+  {Lower-order terms}{Asymptotic notation}
+  {$O(z^{-1})$ stands for terms that contain only negative powers of $z$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\bar{\mathbf t}}
+  {Shifted parameter}{Cohomology class}
+  {$\bar{\mathbf t}=t+\ln(q)c_{1}(T)$, the parameter of the extremal specialization.}
+  {}
+  {thm:normalization}
+\ReaderSymbol{sec:introduction}{L}
+  {Line class}{Curve class}
+  {$[L]$ is the class of a line in a fibre of $\PP(V)\to Z$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:introduction}{\lambda_{0}}
+  {Nonzero eigenvalue}{Multiple of $q$}
+  {The one nonzero eigenvalue of quantum multiplication by $c_{1}(X)$ at $r=s+1$. It is $(-1)^{s}q$.}
+  {}
+  {thm:normalization}
+\ReaderSymbol{sec:introduction}{e}
+  {Exponential}{Power series}
+  {The exponential series. The power $q^{c_{1}(T)/z}$ is read as the exponential of $\ln(q)c_{1}(T)/z$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\rk}
+  {Rank}{Nonnegative integer}
+  {The rank of a vector bundle or, for cohomology, its total rank.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{k}
+  {Index of a decomposition}{Integer, $0$ or $1$}
+  {It numbers the semiorthogonal decompositions of $X$ at $\nu=1$. The component from $Z$ has index $m=-k$ in Theorem 1.2.}
+  {}
+  {thm:aperture}
+\ReaderSymbol{sec:introduction}{G}
+  {Meijer function}{Special function}
+  {The $G$-function of Meijer, here with values in cohomology.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:introduction}{\epsilon}
+  {Aperture constant}{$1$ or $\tfrac12$}
+  {It is $1$ for $\nu>1$ and $\tfrac12$ for $\nu=1$.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{thm:aperture}{\mathbf Z}
+  {Integers}{Set of numbers}
+  {All integers, negative ones included.}
+  {}
+  {thm:aperture}
+\ReaderSymbol{thm:aperture}{m}
+  {Component index}{Integer}
+  {It numbers the components whose expansions are compared.}
+  {}
+  {thm:aperture}
+\ReaderSymbol{thm:aperture}{\pi}
+  {Number pi}{Real constant}
+  {The half-turn, as an angle.}
+  {}
+  {thm:aperture}
+\ReaderUse{passage:blowup-sectors}{thm:aperture}{m}
+\ReaderUse{passage:blowup-sectors}{thm:aperture}{\pi}
+\ReaderUse{passage:aperture-idea}{thm:aperture}{\pi}
+\ReaderSymbol{passage:aperture-idea}{t}
+  {Argument of the function}{Complex variable}
+  {The variable of the Meijer $G$-function, on the universal cover. It is not the parameter $t$ of the series (1).}
+  {}
+  {passage:aperture-idea}
+
+% --- Abstract ---
+\ReaderUse{paper-start}{sec:introduction}{X}
+\ReaderUse{paper-start}{sec:introduction}{X'}
+\ReaderUse{paper-start}{sec:introduction}{\PP}
+\ReaderUse{paper-start}{sec:introduction}{V}
+\ReaderUse{paper-start}{sec:introduction}{V'}
+\ReaderUse{paper-start}{sec:introduction}{r}
+\ReaderUse{paper-start}{sec:introduction}{s}
+\ReaderUse{paper-start}{sec:introduction}{\rk}
+\ReaderUse{paper-start}{sec:introduction}{H^{*}}
+\ReaderUse{paper-start}{sec:introduction}{J}
+\ReaderUse{paper-start}{sec:introduction}{z}
+\ReaderUse{paper-start}{sec:introduction}{\one}
+\ReaderUse{paper-start}{sec:introduction}{\bar{\mathbf t}}
+\ReaderUse{paper-start}{sec:introduction}{t}
+\ReaderUse{paper-start}{sec:introduction}{q}
+\ReaderUse{paper-start}{sec:introduction}{c_{1}}
+\ReaderUse{paper-start}{sec:introduction}{T}
+\ReaderUse{paper-start}{sec:introduction}{O}
+\ReaderUse{paper-start}{sec:introduction}{\nu}
+\ReaderUse{paper-start}{sec:introduction}{\epsilon}
+\ReaderUse{paper-start}{sec:introduction}{G}
+\ReaderUse{paper-start}{sec:introduction}{d}
+\ReaderUse{paper-start}{thm:aperture}{\pi}
+\ReaderSymbol{paper-start}{\arg t}
+  {Argument of a complex variable}{Angle on the universal cover}
+  {Here $t$ is the variable of the Meijer $G$-function, not the parameter class $t$ of $\bar{\mathbf t}$.}
+  {}
+  {sec:aperture}
+
+% --- Section 2 ---
+\ReaderUse{sec:hypotheses}{sec:introduction}{V}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\PP}
+\ReaderUse{sec:hypotheses}{sec:introduction}{r}
+\ReaderUse{sec:hypotheses}{sec:introduction}{s}
+\ReaderUse{sec:hypotheses}{sec:introduction}{T}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\pi}
+\ReaderUse{sec:hypotheses}{sec:introduction}{c_{1}}
+\ReaderUse{sec:hypotheses}{sec:introduction}{Z}
+\ReaderUse{sec:hypotheses}{sec:introduction}{V'}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\one}
+\ReaderUse{sec:hypotheses}{sec:introduction}{O}
+\ReaderUse{sec:hypotheses}{sec:introduction}{z}
+\ReaderUse{sec:hypotheses}{sec:introduction}{q}
+\ReaderUse{sec:hypotheses}{sec:introduction}{L}
+\ReaderUse{sec:hypotheses}{sec:introduction}{H^{*}}
+\ReaderUse{sec:hypotheses}{sec:introduction}{H}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\nu}
+\ReaderUse{sec:hypotheses}{sec:introduction}{J}
+\ReaderUse{sec:hypotheses}{sec:introduction}{J^{T}}
+\ReaderUse{sec:hypotheses}{sec:introduction}{I}
+\ReaderUse{sec:hypotheses}{sec:introduction}{i}
+\ReaderUse{sec:hypotheses}{sec:introduction}{j}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\epsilon}
+\ReaderUse{sec:hypotheses}{sec:introduction}{\bar{\mathbf t}}
+\ReaderUse{sec:hypotheses}{sec:introduction}{e}
+\ReaderSymbol{sec:hypotheses}{\rho_{i}}
+  {Chern root of V}{Class of degree two}
+  {The Chern roots $\rho_{1},\dots,\rho_{r}$ of $V$, pulled back to $\PP(V)$.}
+  {}
+  {sec:hypotheses}
+\ReaderAlias{sec:hypotheses}{\rho_{i}}{\rho_{1}}
+\ReaderAlias{sec:hypotheses}{\rho_{i}}{\rho_{r}}
+\ReaderSymbol{sec:hypotheses}{\sigma_{j}}
+  {Chern root of V′}{Class of degree two}
+  {The Chern roots $\sigma_{1},\dots,\sigma_{s}$ of $V'$, pulled back to $\PP(V)$.}
+  {}
+  {sec:hypotheses}
+\ReaderAlias{sec:hypotheses}{\sigma_{j}}{\sigma_{1}}
+\ReaderAlias{sec:hypotheses}{\sigma_{j}}{\sigma_{s}}
+\ReaderSymbol{sec:hypotheses}{\mathcal O_{\PP(V)}}
+  {Twisting line bundle}{Line bundle on $\PP(V)$}
+  {The number in parentheses is the degree on a line in a fibre.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:hypotheses}{\mathcal O_{\PP(V)}}{\mathcal
+O_{\PP(V)}}
+\ReaderSymbol{sec:hypotheses}{Y}
+  {Any variety}{Smooth projective variety}
+  {The variety whose $J$-function is defined.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{J^{Y}}
+  {J-function}{Generating series}
+  {The $J$-function of $Y$. It equals $zS^{Y}(Q,t,z)^{-1}\one$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{S^{Y}}
+  {Fundamental solution}{Operator on cohomology}
+  {The fundamental solution of the quantum differential equation of $Y$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{Q}
+  {Novikov variable}{Formal variable}
+  {$Q^{d}$ records the curve class $d$. The extremal specialization puts $Q^{k[L]}=1$ and all other $Q^{d}=0$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{d}
+  {Curve class or degree}{Curve class, later an integer}
+  {In $Q^{d}$ it is a curve class. After the extremal specialization only the classes $k[L]$ remain, and the summands of the series (1) are numbered by this multiple, again written $d$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{k}
+  {Multiple of a line}{Integer}
+  {The class $k[L]$ is $k$ times the class of a line in a fibre.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{t}
+  {Parameter}{Cohomology class}
+  {The class on which the $J$-function depends. In the extremal specialization it comes from $H^{*}(Z)$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{QH^{*}_{\mathrm{ext}}}
+  {Extremal quantum cohomology}{Ring over power series in $q$}
+  {Quantum cohomology that counts only curves whose class is a multiple of $[L]$.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:hypotheses}{T'}
+  {Other local model}{Noncompact smooth variety}
+  {The local model for the other side $X'$ of the flip.}
+  {}
+  {sec:hypotheses}
+\ReaderUse{passage:third-row}{thm:aperture}{\pi}
+\ReaderSymbol{passage:third-row}{t}
+  {Argument of the function}{Complex variable}
+  {The variable of the $G$-function in the cited expansion theorem.}
+  {}
+  {passage:third-row}
+
+% --- Section 3 ---
+\ReaderUse{sec:normalization}{sec:introduction}{\PP}
+\ReaderUse{sec:normalization}{sec:introduction}{Z}
+\ReaderUse{sec:normalization}{sec:introduction}{T}
+\ReaderUse{sec:normalization}{sec:introduction}{r}
+\ReaderUse{sec:normalization}{sec:introduction}{s}
+\ReaderUse{sec:normalization}{sec:introduction}{\nu}
+\ReaderUse{sec:normalization}{sec:introduction}{H}
+\ReaderUse{sec:normalization}{sec:introduction}{\one}
+\ReaderUse{sec:normalization}{sec:introduction}{q}
+\ReaderUse{sec:normalization}{sec:introduction}{c_{1}}
+\ReaderUse{sec:normalization}{sec:introduction}{H^{*}}
+\ReaderUse{sec:normalization}{sec:introduction}{O}
+\ReaderUse{sec:normalization}{sec:introduction}{J}
+\ReaderUse{sec:normalization}{sec:introduction}{J^{T}}
+\ReaderUse{sec:normalization}{sec:introduction}{X}
+\ReaderUse{sec:normalization}{sec:introduction}{X'}
+\ReaderUse{sec:normalization}{sec:introduction}{L}
+\ReaderUse{sec:normalization}{sec:introduction}{\rk}
+\ReaderUse{sec:normalization}{sec:introduction}{\bar{\mathbf t}}
+\ReaderUse{sec:normalization}{sec:introduction}{m}
+\ReaderUse{sec:normalization}{sec:introduction}{i}
+\ReaderUse{sec:normalization}{sec:introduction}{j}
+\ReaderSymbol{sec:normalization}{d}
+  {Curve degree}{Nonnegative integer}
+  {It numbers the summands of the series. The curve class is $d[L]$. Equation (5), Lemma 3.6 and the proofs that write $d$ for the curve class itself have entries of their own.}
+  {}
+  {lem:order}
+\ReaderUse{sec:normalization}{sec:hypotheses}{Q}
+\ReaderSymbol{sec:normalization}{V}
+  {First bundle}{Vector bundle of rank $r$}
+  {The bundle on $Z$, and also its pullback to $Y$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{V'}
+  {Second bundle}{Vector bundle of rank $s$}
+  {The bundle on $Z$, and also its pullback to $Y$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{V'(-1)}
+  {Twisted bundle}{Vector bundle on $\PP(V)$}
+  {The bundle $\pi^{*}V'\otimes\mathcal O_{\PP(V)}(-1)$, whose total space is $T$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{sec:normalization}{z}
+  {Expansion variable}{Formal variable}
+  {The series of this section are expanded in powers of $z^{-1}$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{t}
+  {Parameter}{Class from $H^{*}(Z)$}
+  {Its coordinates are formal variables.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{\rho_{i}}
+  {Chern root of V}{Element of degree two}
+  {A Chern root of $V$. On $Y$ each root exists individually.}
+  {}
+  {sec:normalization}
+\ReaderAlias{sec:normalization}{\rho_{i}}{\rho_i}
+\ReaderAlias{sec:normalization}{\rho_{i}}{\rho_{1}}
+\ReaderAlias{sec:normalization}{\rho_{i}}{\rho_{r}}
+\ReaderSymbol{sec:normalization}{\sigma_{j}}
+  {Chern root of V′}{Element of degree two}
+  {A Chern root of $V'$. On $Y$ each root exists individually.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{\phi}
+  {Flag bundle map}{Morphism $Y\to Z$}
+  {The projection of the flag bundle of $V\oplus V'$. A star denotes pullback, which is injective on cohomology.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{Y}
+  {Flag bundle}{Smooth variety over $Z$}
+  {The flag bundle of $V\oplus V'$. On it both bundles are filtered with line bundles as quotients.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{\PP_{Y}}
+  {Projective bundle over the flag bundle}{Bundle construction}
+  {$\PP_{Y}(V)$ is the projective bundle of the pullback of $V$ to $Y$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{A}
+  {Coefficient ring}{Cohomology ring of $\PP_{Y}(V)$}
+  {The ring in which the coefficients of the series (1) are computed.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{R}
+  {Ring of coefficients}{Ring over $A$}
+  {$A[\ln q][[t]]$, polynomials in $\ln q$ and power series in the coordinates of $t$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{a}
+  {Part free of z}{Element of $A$}
+  {The class $\rho_{i}+H$ in a factor $mz+a$ of the denominator.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{l}
+  {Summation index}{Nonnegative integer}
+  {It numbers the terms of the geometric series.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{n}
+  {Exponent of z}{Integer}
+  {The largest power of $z$ with a nonzero coefficient is the $z$-order.}
+  {}
+  {sec:normalization}
+\ReaderUse{sec:normalization}{sec:introduction}{e}
+\ReaderSymbol{sec:normalization}{k}
+  {Multiple of a line}{Integer}
+  {The class $k[L]$ is $k$ times the class of a line in a fibre.}
+  {}
+  {sec:hypotheses}
+\ReaderSymbol{sec:normalization}{\lambda}
+  {Equivariant parameter}{Generator of equivariant cohomology of a point}
+  {It belongs to the action of $\C^{\times}$ on the fibres of $T$ by inverse scaling.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{sec:normalization}{\C^{\times}}
+  {Multiplicative group}{Group}
+  {The nonzero complex numbers.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{\C}
+  {Complex numbers}{Field}
+  {$\C(\lambda)$ is the field of rational functions in $\lambda$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{sec:normalization}{J^{T}_{\lambda}}
+  {Twisted J-function}{Series over $\C(\lambda)$}
+  {The $J$-function of the twisted theory of $T$, in the extremal specialization.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{sec:normalization}{\mathcal L_{T}^{\lambda}}
+  {Twisted cone}{Lagrangian cone}
+  {Givental’s cone of the twisted theory of $T$, in the extremal specialization.}
+  {}
+  {passage:twisted-theory}
+\ReaderAlias{sec:normalization}{\mathcal L_{T}^{\lambda}}{\mathcal L^{\lambda}_{T}}
+\ReaderSymbol{sec:normalization}{\mathcal L_{\PP(V)}}
+  {Cone of the projective bundle}{Lagrangian cone}
+  {Givental’s cone of $\PP(V)$, in the extremal specialization.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{sec:normalization}{I_{\lambda}}
+  {Twisted series}{Series in $q$, $t$ and $z$}
+  {The series (6). At $\lambda=0$ it is the series (1).}
+  {}
+  {lem:cone}
+\ReaderSymbol{sec:normalization}{f}
+  {Point of the cone}{Series in $z$}
+  {A point of the cone in the normalized form $z\one+\tau+O(z^{-1})$.}
+  {}
+  {lem:jslice}
+\ReaderSymbol{sec:normalization}{\tau}
+  {Parameter value}{Element of the parameter space}
+  {The coefficient of $z^{0}$ in a normalized point of the cone, at which the $J$-function is evaluated.}
+  {}
+  {lem:jslice}
+\ReaderSymbol{sec:normalization}{\mathbb T}
+  {Large torus}{Torus $(\C^{\times})^{r+s}$}
+  {It scales the line-bundle summands of $V$ and $V'$ when both split.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{sec:normalization}{S}
+  {Small torus}{Torus $(\C^{\times})^{2}$}
+  {It scales the two bundles $V$ and $V'$.}
+  {}
+  {sec:normalization}
+\ReaderSymbol{passage:twisted-theory}{\pi}
+  {Bundle projection}{Morphism $\PP(V)\to Z$}
+  {A star denotes pullback along it.}
+  {}
+  {sec:introduction}
+\ReaderUse{passage:twisted-theory}{sec:introduction}{\mathcal O_{\PP(V)}}
+\ReaderSymbol{passage:twisted-theory}{H^{2}_{\C^{\times}}}
+  {Equivariant cohomology}{Vector space of degree-two classes}
+  {Applied to a point it is spanned by $\lambda$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{passage:twisted-theory}{e_{\lambda}}
+  {Equivariant Euler class}{Multiplicative class}
+  {For $V'(-1)$ it is the product of the roots $-\lambda+\sigma_{j}-H$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{passage:twisted-theory}{a}
+  {First class in the pairing}{Cohomology class of $\PP(V)$}
+  {The first argument of the twisted pairing $(\ ,\ )_{\lambda}$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{passage:twisted-theory}{b}
+  {Second class in the pairing}{Cohomology class of $\PP(V)$}
+  {The second argument of the twisted pairing $(\ ,\ )_{\lambda}$.}
+  {}
+  {passage:twisted-theory}
+\ReaderSymbol{passage:divisor-equation}{\mathcal T}
+  {Theory}{Gromov–Witten theory}
+  {Either the untwisted theory or the theory twisted by the inverse Euler class.}
+  {}
+  {passage:divisor-equation}
+\ReaderSymbol{passage:divisor-equation}{J^{\mathcal T}}
+  {J-function of the theory}{Generating series}
+  {The sum of its parts $J^{\mathcal T}_{d}$, weighted by $Q^{d}$.}
+  {}
+  {passage:divisor-equation}
+\ReaderSymbol{passage:divisor-equation}{J^{\mathcal T}_{d}}
+  {Part of one degree}{Coefficient of $Q^{d}$}
+  {The part of $J^{\mathcal T}$ that belongs to the curve class $d$.}
+  {}
+  {passage:divisor-equation}
+\ReaderSymbol{passage:divisor-equation}{D}
+  {Divisor class}{Class of degree two}
+  {The class along which the parameter is shifted. In the application it is $c_{1}(T)$.}
+  {}
+  {passage:divisor-equation}
+\ReaderSymbol{passage:divisor-equation}{d}
+  {Curve class}{Class of a curve}
+  {$\langle D,d\rangle$ is the degree of $D$ on it.}
+  {}
+  {passage:divisor-equation}
+\ReaderSymbol{lem:jslice}{\mathcal L}
+  {Cone}{Lagrangian cone}
+  {One of $\mathcal L_{\PP(V)}$ and $\mathcal L_{T}^{\lambda}$.}
+  {}
+  {lem:jslice}
+\ReaderSymbol{lem:jslice}{J}
+  {J-function of the cone}{Generating series}
+  {The $J$-function that belongs to $\mathcal L$.}
+  {}
+  {lem:jslice}
+\ReaderSymbol{lem:cone}{L_{i}}
+  {Summand of V}{Line bundle on $Z$}
+  {Its first Chern class is $\rho_{i}$.}
+  {}
+  {lem:cone}
+\ReaderSymbol{lem:cone}{M_{j}}
+  {Summand of V′}{Line bundle on $Z$}
+  {Its first Chern class is $\sigma_{j}$.}
+  {}
+  {lem:cone}
+\ReaderUse{proof-lem:cone}{lem:cone}{M_{j}}
+\ReaderUse{proof-lem:cone}{passage:twisted-theory}{\pi}
+\ReaderUse{proof-lem:cone}{passage:twisted-theory}{\mathcal O_{\PP(V)}}
+\ReaderUse{proof-lem:cone}{passage:twisted-theory}{e_{\lambda}}
+\ReaderSymbol{proof-lem:cone}{\PP^{r-1}}
+  {Projective space}{Fibre of $\PP(V)\to Z$}
+  {The projective space of dimension $r-1$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{f}
+  {Stable map}{Morphism $C\to\PP(V)$}
+  {A stable map of genus zero and class $k[L]$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{C}
+  {Curve}{Connected nodal curve of genus zero}
+  {The domain of the stable map $f$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{C_{i}}
+  {Component}{Irreducible component of $C$}
+  {The components are numbered by $i$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{k_{i}}
+  {Degree on a component}{Nonnegative integer}
+  {The degree of $f$ on $C_{i}$. The sum of all $k_{i}$ is $k$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{i}
+  {Index}{Positive integer}
+  {It numbers the components $C_{i}$ of the curve.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{H^{0}}
+  {Global sections}{Vector space}
+  {The space of global sections of a bundle on the curve.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{W}
+  {Dual bundle}{Vector bundle on $\PP(V)$}
+  {The dual of $V'(-1)$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{c}
+  {Multiplicative class}{Invertible characteristic class}
+  {Here the inverse Euler class, so $c(x)=x^{-1}$ for a line bundle with class $x$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{F}
+  {Twisting bundle}{Sum of line bundles on $\PP(V)$}
+  {The bundle $V'(-1)$, written as a sum of line bundles.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{I^{\mathrm{tw}}}
+  {Hypergeometric modification}{Series on the twisted cone}
+  {The $J$-function of $\PP(V)$ with each coefficient multiplied by the factor $M_{D}(z)$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{M_{D}}
+  {Modification factor}{Function of $z$}
+  {The factor that the twist contributes in degree $D$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{D}
+  {Curve class or divisor}{Effective curve class}
+  {A curve class of $\PP(V)$, as in $Q^{D}$. Only where the parameter is shifted by $D=c_{1}(T)$ is it the divisor class of equation (5).}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{J^{\PP(V)}}
+  {J-function of the projective bundle}{Generating series}
+  {The $J$-function of the compact space $\PP(V)$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{J^{\PP(V)}_{D}}
+  {Coefficient of one degree}{Coefficient of $J^{\PP(V)}$}
+  {The coefficient that belongs to the curve class in the subscript.}
+  {}
+  {proof-lem:cone}
+\ReaderAlias{proof-lem:cone}{J^{\PP(V)}_{D}}{J^{\PP(V)}_{d[L]}}
+\ReaderSymbol{proof-lem:cone}{m}
+  {Index of a factor}{Integer}
+  {In the modification factor $M_{D}$ it runs over all integers up to the bound shown. After the substitution $m=-l$ it runs from $0$ to $d-1$, as in the numerator of (6).}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{x}
+  {Chern class of a line bundle}{Class of degree two}
+  {The first Chern class of the line bundle whose factor is computed.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{x_{j}}
+  {Equivariant root}{Class of degree two}
+  {$x_{j}=\sigma_{j}-H-\lambda$.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{l}
+  {Index of a factor}{Integer from $1-d$ to $0$}
+  {It is minus the index $m$ of the numerator in (6).}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{proof-lem:cone}{\mathbb N}
+  {Nonnegative integers}{Set of numbers}
+  {$\mathbb N[L]$ is the set of nonnegative multiples of the line class.}
+  {}
+  {proof-lem:cone}
+\ReaderSymbol{lem:limit}{d}
+  {Curve class}{Multiple of $[L]$}
+  {The class $k[L]$ whose coefficient is considered.}
+  {}
+  {lem:limit}
+\ReaderUse{proof-lem:limit}{lem:limit}{d}
+\ReaderUse{proof-lem:limit}{passage:twisted-theory}{e_{\lambda}}
+\ReaderSymbol{proof-lem:limit}{E}
+  {Twisting bundle}{Vector bundle on $\PP(V)$}
+  {Short for $V'(-1)$.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{E_{0,n+1,d}}
+  {Twisting complex}{Virtual vector bundle}
+  {The difference of the two direct images of $f^{*}E$ on the space of stable maps with $n+1$ marked points and class $d$.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{R^{0}}
+  {Direct image}{Sheaf on the space of stable maps}
+  {Its fibres are the global sections on the curves.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{R^{1}}
+  {First higher direct image}{Sheaf on the space of stable maps}
+  {Its fibres are the first cohomology groups on the curves.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{\pi_{\mathcal C*}}
+  {Pushforward along the curve}{Direct image}
+  {The pushforward along the universal curve over the space of stable maps.}
+  {}
+  {proof-lem:limit}
+\ReaderAlias{proof-lem:limit}{\pi_{\mathcal C*}}{\pi_{\mathcal
+  C*}}
+\ReaderSymbol{proof-lem:limit}{f}
+  {Universal map}{Morphism to $\PP(V)$}
+  {The stable map, on one curve $C$ or on the universal curve.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{C}
+  {Curve}{Connected nodal curve of genus zero}
+  {The domain of a stable map.}
+  {}
+  {proof-lem:cone}
+\ReaderUse{proof-lem:limit}{proof-lem:cone}{H^{0}}
+\ReaderSymbol{proof-lem:limit}{n}
+  {Number of markings}{Nonnegative integer}
+  {The number of marked points that carry the parameter.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{\phi_{a}}
+  {Basis element}{Cohomology class of $\PP(V)$}
+  {A basis of the cohomology of $\PP(V)$, numbered by $a$.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{\phi^{a}}
+  {Dual basis element}{Cohomology class of $\PP(V)$}
+  {The dual basis for the ordinary pairing of $\PP(V)$.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{e}
+  {Euler class}{Characteristic class}
+  {The top Chern class of a bundle.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{\overline M_{0,n+1}}
+  {Space of stable maps}{Moduli space}
+  {Stable maps of genus zero with $n+1$ marked points, to the given space and of the given class.}
+  {}
+  {proof-lem:limit}
+\ReaderSymbol{proof-lem:limit}{j_{T}}
+  {Zero section}{Embedding $\PP(V)\to T$}
+  {The upper star denotes pullback and the lower star pushforward.}
+  {}
+  {proof-lem:limit}
+\ReaderAlias{proof-lem:limit}{j_{T}}{j_{T}^{*}}
+\ReaderAlias{proof-lem:limit}{j_{T}}{j_{T*}}
+\ReaderSymbol{proof-lem:split-reduction}{\tilde\phi}
+  {Induced map}{Morphism $T_{Y}\to T$}
+  {The base change of $\phi$ to the local model.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{T_{Y}}
+  {Local model over the flag bundle}{Smooth variety}
+  {The fibre product $Y\times_{Z}T$. It is not compact for $s\ge1$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{\overline M_{0,n}}
+  {Space of stable maps}{Moduli space}
+  {Stable maps of genus zero with $n$ marked points, to the given space and of the given class.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{d}
+  {Curve class}{Multiple of $[L]$}
+  {The class of the stable maps.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{\tau}
+  {Formal parameter}{Cohomology class of $T$}
+  {A formal parameter at which $J^{T}$ is evaluated.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{J^{T_{Y}}}
+  {J-function over the flag bundle}{Generating series}
+  {The extremal $J$-function of $T_{Y}$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{\Theta}
+  {Tangent bundle}{Vector bundle}
+  {The tangent bundle of the space in the subscript.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderAlias{proof-lem:split-reduction}{\Theta}{\Theta_{T}}
+\ReaderAlias{proof-lem:split-reduction}{\Theta}{\Theta_{T_{Y}}}
+\ReaderSymbol{proof-lem:split-reduction}{\Theta_{Y/Z}}
+  {Relative tangent bundle}{Vector bundle on $Y$}
+  {The tangent vectors of $Y$ along the fibres of $Y\to Z$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{\varpi}
+  {Projection}{Morphism $T_{Y}\to Y$}
+  {A star denotes pullback along it.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{D_{Y}}
+  {Difference of Chern classes}{Class of degree two}
+  {The difference of $c_{1}(T_{Y})$ and the pullback of $c_{1}(T)$. It comes from $Y$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{\bar{\mathbf t}_{Y}}
+  {Shifted parameter over the flag bundle}{Cohomology class of $T_{Y}$}
+  {The parameter $\tilde\phi^{*}t+\ln(q)c_{1}(T_{Y})$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{proof-lem:split-reduction}{V_{Y}}
+  {Pulled-back bundle}{Vector bundle on $Y$}
+  {The pullback of $V$ to $Y$.}
+  {}
+  {proof-lem:split-reduction}
+\ReaderSymbol{passage:associated-graded}{A}
+  {Sub-bundle}{Vector bundle}
+  {The sub-bundle of $V$ in one step of the filtration.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{Q}
+  {Quotient bundle}{Vector bundle}
+  {The quotient of $V$ by $A$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{V}
+  {Filtered bundle}{Vector bundle of rank $r$}
+  {The bundle that is deformed to $A\oplus Q$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{t}
+  {Deformation coordinate}{Coordinate on the affine line}
+  {At $t=1$ the family gives $V$, at $t=0$ it gives $A\oplus Q$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{\mathbf A}
+  {Affine line}{Curve}
+  {$\mathbf A^{1}$ is the base of the deformation.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{d}
+  {Quotient map}{Bundle map $V\to Q$}
+  {Its kernel is $A$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{g}
+  {Map of the family}{Surjective bundle map $V\oplus Q\to Q$}
+  {It sends $(v,w)$ to $d(v)-tw$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{v}
+  {Vector in V}{Element of a fibre}
+  {The first entry of a pair in $V\oplus Q$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{w}
+  {Vector in Q}{Element of a fibre}
+  {The second entry of a pair in $V\oplus Q$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{R^{1}}
+  {First higher direct image}{Vector bundle on the family of moduli spaces}
+  {Here the relative obstruction bundle, of rank $s(k-1)$.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{\pi_{\mathcal C*}}
+  {Pushforward along the curve}{Direct image}
+  {The pushforward along the universal curve.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{\pi_{\mathcal C}}
+  {Universal curve}{Morphism}
+  {The projection of the universal curve to the space of stable maps.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{f}
+  {Universal map}{Morphism}
+  {The map from the universal curve to the projective bundle.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{\psi}
+  {Cotangent class}{Class of degree two}
+  {The first Chern class of the cotangent line at a marked point.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{e}
+  {Euler class}{Characteristic class}
+  {The top Chern class of a bundle.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{passage:associated-graded}{H^{0}}
+  {Cohomology of degree zero}{Vector space}
+  {For the connected affine line it consists of constants.}
+  {}
+  {passage:associated-graded}
+\ReaderSymbol{cor:equivariant}{G}
+  {Torus}{Algebraic torus}
+  {It acts trivially on $Z$ and by bundle automorphisms on $V$ and $V'$.}
+  {}
+  {cor:equivariant}
+\ReaderSymbol{cor:equivariant}{t}
+  {Parameter}{Class in $H^{*}_{G}(Z)$}
+  {The equivariant parameter of the $J$-function.}
+  {}
+  {cor:equivariant}
+\ReaderSymbol{cor:equivariant}{H^{*}_{G}}
+  {Equivariant cohomology}{Graded ring}
+  {The cohomology that takes the action of $G$ into account.}
+  {}
+  {cor:equivariant}
+\ReaderSymbol{cor:equivariant}{e_{G}}
+  {Equivariant Euler class}{Characteristic class}
+  {The $G$-equivariant top Chern class of a bundle.}
+  {}
+  {cor:equivariant}
+\ReaderUse{cor:equivariant}{proof-lem:limit}{R^{1}}
+\ReaderUse{cor:equivariant}{proof-lem:limit}{\pi_{\mathcal C*}}
+\ReaderSymbol{cor:equivariant}{f}
+  {Universal map}{Morphism}
+  {The map from the universal curve.}
+  {}
+  {cor:equivariant}
+\ReaderSymbol{cor:equivariant}{\overline M_{0,n+1}}
+  {Space of stable maps}{Moduli space}
+  {Stable maps of genus zero to $T$ with $n+1$ marked points and class $k[L]$.}
+  {}
+  {cor:equivariant}
+\ReaderSymbol{sec:normalization}{G}
+  {Torus}{Algebraic torus}
+  {A torus that acts trivially on $Z$ and by bundle automorphisms on $V$ and $V'$.}
+  {}
+  {cor:equivariant}
+\ReaderUse{proof-cor:equivariant}{cor:equivariant}{t}
+\ReaderUse{proof-cor:equivariant}{cor:equivariant}{H^{*}_{G}}
+\ReaderSymbol{proof-cor:equivariant}{g}
+  {Rank of the torus}{Nonnegative integer}
+  {$G$ is a product of $g$ copies of $\C^{\times}$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{N}
+  {Size of the approximation}{Positive integer}
+  {For large $N$ the space $B_{N}$ replaces the classifying space of $G$ in low degrees.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{E_{N}}
+  {Space with free action}{Open subset of an affine space}
+  {$G$ acts freely on it.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{B_{N}}
+  {Finite classifying space}{Smooth projective variety}
+  {The quotient $E_{N}/G$, a product of $g$ projective spaces.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{\PP^{N-1}}
+  {Projective space}{Smooth projective variety}
+  {The projective space of dimension $N-1$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{V_{N}}
+  {Approximating bundle}{Vector bundle of rank $r$ on $Z\times B_{N}$}
+  {The quotient of $V\times E_{N}$ by $G$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{V'_{N}}
+  {Approximating bundle}{Vector bundle of rank $s$ on $Z\times B_{N}$}
+  {The quotient of $V'\times E_{N}$ by $G$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{T_{N}}
+  {Approximating local model}{Noncompact smooth variety}
+  {The quotient of $T\times E_{N}$ by $G$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{H^{k}_{G}}
+  {Equivariant cohomology in one degree}{Vector space}
+  {The part of degree $k$ of the $G$-equivariant cohomology.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{H^{k}}
+  {Cohomology in one degree}{Vector space}
+  {The part of degree $k$ of ordinary cohomology.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{k}
+  {Cohomological degree}{Integer less than $2N-1$}
+  {The degree in which $T_{N}$ computes the equivariant cohomology of $T$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{c^{G}_{1}}
+  {Equivariant Chern class}{Class of degree two}
+  {The equivariant first Chern class of the tangent bundle.}
+  {}
+  {proof-cor:equivariant}
+\ReaderSymbol{proof-cor:equivariant}{\mathcal O_{\PP(V_{N})}}
+  {Twisting line bundle}{Line bundle on $\PP(V_{N})$}
+  {Its first Chern class corresponds to $H$.}
+  {}
+  {proof-cor:equivariant}
+\ReaderAlias{proof-cor:equivariant}{\mathcal O_{\PP(V_{N})}}{\mathcal
+  O_{\PP(V_{N})}}
+\ReaderUse{passage:approximation}{sec:normalization}{k}
+\ReaderSymbol{passage:approximation}{\overline M_{0,n}}
+  {Space of stable maps}{Moduli space}
+  {Stable maps of genus zero with $n$ marked points, to the given space and of class $k[L]$.}
+  {}
+  {passage:approximation}
+\ReaderUse{passage:approximation}{passage:associated-graded}{\psi}
+\ReaderUse{passage:approximation}{cor:equivariant}{e_{G}}
+\ReaderUse{passage:approximation}{proof-lem:limit}{j_{T}}
+\ReaderSymbol{cor:presentation}{QH^{*}}
+  {Quantum cohomology}{Ring}
+  {Here the quantum cohomology of $X$ after the extremal specialization.}
+  {}
+  {cor:presentation}
+\ReaderSymbol{cor:presentation}{\star_{q}}
+  {Quantum product}{Product on cohomology}
+  {The product after the extremal specialization, with the variable $q$.}
+  {}
+  {cor:presentation}
+\ReaderSymbol{cor:presentation}{\lambda_{0}}
+  {Nonzero eigenvalue}{Multiple of $q$}
+  {The one nonzero eigenvalue at $r=s+1$.}
+  {}
+  {cor:presentation}
+\ReaderUse{cor:presentation}{thm:aperture}{\pi}
+\ReaderUse{proof-cor:presentation}{sec:hypotheses}{QH^{*}_{\mathrm{ext}}}
+\ReaderSymbol{proof-cor:presentation}{QH^{*}_{\mathrm{ext},\mathbb T}}
+  {Equivariant extremal quantum cohomology}{Ring}
+  {The version of the extremal quantum cohomology for the torus $\mathbb T$.}
+  {}
+  {proof-cor:presentation}
+\ReaderSymbol{proof-cor:presentation}{i^{*}}
+  {Restriction to the local model}{Ring homomorphism}
+  {It goes from the extremal quantum cohomology of $X$ to that of $T$.}
+  {}
+  {proof-cor:presentation}
+\ReaderSymbol{proof-cor:presentation}{\lambda_{k}}
+  {Nonzero eigenvalue}{Multiple of $q$}
+  {The nonzero eigenvalues for general $r>s$, numbered by $k$.}
+  {}
+  {proof-cor:presentation}
+\ReaderSymbol{proof-cor:presentation}{k}
+  {Index of an eigenvalue}{Integer from $0$ to $r-s-1$}
+  {At $r-s=1$ only $k=0$ occurs.}
+  {}
+  {proof-cor:presentation}
+\ReaderUse{proof-cor:presentation}{cor:presentation}{\lambda_{0}}
+\ReaderUse{proof-cor:presentation}{cor:presentation}{\pi}
+
+% --- Section 4 ---
+\ReaderUse{sec:aperture}{thm:aperture}{\pi}
+\ReaderUse{sec:aperture}{thm:aperture}{\mathbf Z}
+\ReaderUse{sec:aperture}{sec:introduction}{\nu}
+\ReaderUse{sec:aperture}{sec:introduction}{r}
+\ReaderUse{sec:aperture}{sec:introduction}{s}
+\ReaderUse{sec:aperture}{sec:introduction}{c_{1}}
+\ReaderUse{sec:aperture}{sec:introduction}{V'}
+\ReaderUse{sec:aperture}{sec:introduction}{\epsilon}
+\ReaderUse{sec:aperture}{sec:introduction}{Z}
+\ReaderSymbol{sec:aperture}{z}
+  {Expansion variable}{Nonzero complex number}
+  {Only the quotient $z/q$ matters. Its argument is taken on the universal cover.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{q}
+  {Extremal variable}{Nonzero complex number}
+  {The variable that records the curve degree. In the parenthesis after (8), “$p$ and $q$” are the index counts of the cited appendix instead.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{p}
+  {Index count}{Nonnegative integer}
+  {The name in the cited appendix for the number of upper parameters, which is $s$ here.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{\kappa_{m}}
+  {Central-charge kernel}{Function with values in cohomology}
+  {The kernel of the equivariant central charge for the component $m$.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{m}
+  {Component index}{Integer}
+  {It numbers the kernels $\kappa_{m}$. In the comparison of the sectors $m=-k$.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{G^{r,0}_{s,r}}
+  {Meijer function}{Special function}
+  {Meijer’s $G$-function with $s$ upper and $r$ lower parameters.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{G}
+  {Meijer function}{Special function}
+  {Meijer’s $G$-function.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{\rho_{1}}
+  {Chern roots of V}{Classes of degree two}
+  {The roots $\rho_{1},\dots,\rho_{r}$ are the lower parameters of the $G$-function.}
+  {}
+  {sec:aperture}
+\ReaderAlias{sec:aperture}{\rho_{1}}{\rho_{r}}
+\ReaderSymbol{sec:aperture}{\sigma_{1}}
+  {Chern roots of V′}{Classes of degree two}
+  {The classes $1-\sigma_{1},\dots,1-\sigma_{s}$ are the upper parameters of the $G$-function.}
+  {}
+  {sec:aperture}
+\ReaderAlias{sec:aperture}{\sigma_{1}}{\sigma_{s}}
+\ReaderSymbol{sec:aperture}{t_{m}}
+  {Argument of the kernel}{Point of the universal cover}
+  {The argument of the $G$-function in (7).}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{t}
+  {Argument of the function}{Point of the universal cover}
+  {The variable of the $G$-function in the cited expansion theorem.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{e}
+  {Exponential}{Function}
+  {The exponential function.}
+  {}
+  {sec:aperture}
+\ReaderSymbol{sec:aperture}{k}
+  {Index of a decomposition}{Integer}
+  {For $0\le k\le r-s$ it numbers the semiorthogonal decompositions of $X$. At $\nu=1$ each of them has one component from $Z$, with index $m=-k$.}
+  {}
+  {prop:common}
+\ReaderSymbol{sec:aperture}{\lambda_{0}}
+  {Nonzero eigenvalue}{Multiple of $q$}
+  {The one nonzero eigenvalue at $r=s+1$. It is $-q$ for $(r,s)=(2,1)$.}
+  {}
+  {rem:blowup}
+\ReaderSymbol{proof-lem:ambient}{G^{r,1}_{s,r}}
+  {Meijer function}{Special function}
+  {The $G$-function in the expansion for the tame ray.}
+  {}
+  {proof-lem:ambient}
+\ReaderSymbol{proof-lem:ambient}{t}
+  {Argument of the function}{Point of the universal cover}
+  {$t=e^{\pi\sqrt{-1}(1-s)}(q/z)^{r-s}$.}
+  {}
+  {proof-lem:ambient}
+
+% --- Section 5 ---
+\ReaderUse{sec:scope}{sec:introduction}{X}
+\ReaderUse{sec:scope}{sec:introduction}{X'}
+\ReaderUse{sec:scope}{sec:introduction}{r}
+\ReaderUse{sec:scope}{sec:introduction}{s}
+\ReaderUse{sec:scope}{sec:introduction}{\nu}
+\ReaderUse{sec:scope}{sec:introduction}{J}
+\ReaderUse{sec:scope}{sec:introduction}{H^{*}}
+\ReaderUse{sec:scope}{sec:introduction}{Z}
+\ReaderUse{sec:scope}{sec:introduction}{\PP}
+\ReaderUse{sec:scope}{sec:introduction}{V'}
+\ReaderUse{sec:scope}{sec:introduction}{L}
+\ReaderUse{sec:scope}{sec:introduction}{c_{1}}
+\ReaderUse{sec:scope}{sec:introduction}{T}
+\ReaderUse{sec:scope}{sec:introduction}{\bar{\mathbf t}}
+\ReaderUse{sec:scope}{sec:introduction}{q}
+\ReaderUse{sec:scope}{sec:introduction}{t}
+\ReaderUse{sec:scope}{sec:introduction}{z}
+\ReaderUse{sec:scope}{sec:introduction}{d}
+\ReaderUse{sec:scope}{sec:introduction}{m}
+\ReaderUse{sec:scope}{sec:introduction}{\sigma_{j}}
+\ReaderUse{sec:scope}{sec:introduction}{H}
+\ReaderUse{sec:scope}{sec:introduction}{I}
+\ReaderUse{sec:scope}{sec:introduction}{\epsilon}
+\ReaderSymbol{sec:scope}{V}
+  {First bundle}{Vector bundle of rank $r$ on $Z$}
+  {Its projective bundle contains the extremal lines.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:scope}{sec:aperture}{\kappa_{m}}
+\ReaderUse{sec:scope}{sec:introduction}{G}
+\ReaderUse{sec:scope}{sec:normalization}{\mathbb T}
+\ReaderUse{sec:scope}{sec:normalization}{S}
+
+% --- References ---
+\ReaderUse{references}{sec:introduction}{G}

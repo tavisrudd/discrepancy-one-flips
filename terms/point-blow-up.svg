@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="1020" height="570">
+<path d="M229.0 149.2L295.0 34.8" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M23.1 47.4L120.9 11.9" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M204.8 125.0L319.2 59.0" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M20.8 80.2L123.2 62.2" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M196.0 92.0L328.0 92.0" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M20.0 92.0L124.0 92.0" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M204.8 59.0L319.2 125.0" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M20.8 103.8L123.2 121.8" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M229.0 34.8L295.0 149.2" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M23.1 136.6L120.9 172.1" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M72 10V162" stroke="var(--rust)" stroke-width="3"/>
+<circle cx="262" cy="92" r="5" fill="var(--rust)"/>
+<path d="M146 92H180M173 87L180 92L173 97" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+<text x="163" y="81" fill="var(--ink)" font-family="STIX Two Text,serif" font-size="19" font-style="italic" text-anchor="middle">p</text>
+<text x="72" y="182" fill="var(--ink)" font-family="STIX Two Text,serif" font-size="19" font-style="italic" text-anchor="middle">F</text>
+<text x="262" y="126" fill="var(--ink)" font-family="STIX Two Text,serif" font-size="19" font-style="italic" text-anchor="middle">Z</text>
+</svg>

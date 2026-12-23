@@ -1,4 +1,4 @@
-\section{Introduction}
+\section{Introduction}\label{sec:introduction}\ReaderCites{BFR,SS,GGI,Brown,CoatesGivental,CCIT,Meijer,Luke}
 
 A \emph{standard flip} \(X\dashrightarrow X'\), in the setting of
 Bondal--Orlov and of Belmans, Fu and Raedschelders \cite{BFR}, is built from
@@ -46,7 +46,7 @@ extremal specialization \cite[(33)]{SS} of Novikov and parameter variables,
     \sum_{d\ge0}q^{(r-s)d}\,
     \frac{\prod_{j=1}^{s}\prod_{m=0}^{d-1}(\sigma_{j}-H-mz)}
          {\prod_{i=1}^{r}\prod_{m=1}^{d}(\rho_{i}+H+mz)},
-\end{equation}
+\end{equation}\ReaderCites{SS}
 which is \cite[(35)]{SS}.  Everything after Section~4 of \cite{SS} runs on
 this formula: the ring presentation \cite[(37)]{SS} is deduced from it, the
 extremal spectrum is read off from that presentation, and the modified
@@ -83,7 +83,7 @@ name, using the twisted \(I\)-function theorem of \cite{CCIT} for the
 inverse Euler class, and checks that none of them restricts \(r-s\).
 
 \begin{theorem}
-  \label{thm:normalization}
+  \label{thm:normalization}\uses{eq:ss35,eq:barparam,eq:ss37}
   Let \(r=s+1\) with \(s\ge1\).  Then, in the extremal specialization
   \cite[(33)]{SS} and with the same formal variables and cohomological
   completion as in \cite[Theorem~4.4]{SS}, the degree-\(d\) summand of
@@ -99,7 +99,7 @@ inverse Euler class, and checks that none of them restricts \(r-s\).
   \(s\ge1\), as does \cite[Theorem~1.2]{SS}, with the single nonzero
   eigenvalue \(\lambda_{0}(q)=(-1)^{s}q\) of multiplicity
   \(\rk H^{*}(Z)\).
-\end{theorem}
+\end{theorem}\ReaderCites{SS}\ReaderInteractive{order}
 
 The negative assertion of \cite[Remark~4.5(3)]{SS} is therefore accurate, in
 the range \(r>s\) it addresses, only for \(s=0\), where \((r,s)=(1,0)\) and
@@ -107,7 +107,7 @@ the degree-one summand of \eqref{eq:ss35} does contribute in \(z\)-order
 zero.
 
 \begin{theorem}
-  \label{thm:aperture}
+  \label{thm:aperture}\uses{eq:ss64}
   Let \(r=s+1\) with \(s\ge1\), and let \(m\in\mathbf Z\).  The asymptotic
   expansion of \cite[Proposition~7.5]{SS} for the component indexed by
   \(m\) is valid on
@@ -120,20 +120,20 @@ zero.
   the tame ray \(\arg(z/q)=(1-s)\pi\).  For \(m=-k\) with \(k\in\{0,1\}\),
   these two sectors meet in an open sector of opening \(2\pi\) containing
   both rays.
-\end{theorem}
+\end{theorem}\ReaderCites{SS}\ReaderInteractive{sectors}
 
-For a codimension-two blow-up, \((r,s)=(2,1)\) and \(k=m=0\), the two
+\ReaderScope{passage:blowup-sectors}{Sectors for a codimension-two blow-up}For a codimension-two blow-up, \((r,s)=(2,1)\) and \(k=m=0\), the two
 sectors are \(-\tfrac{5\pi}{2}<\arg(z/q)<\tfrac{\pi}{2}\) and
 \(|\arg(z/q)|<\tfrac{3\pi}{2}\), and they meet in
 \(-\tfrac{3\pi}{2}<\arg(z/q)<\tfrac{\pi}{2}\), which contains the tame ray
-\(0\) and the eigenvalue ray \(-\pi\).
+\(0\) and the eigenvalue ray \(-\pi\).\ReaderScopeEnd
 
 \begin{corollary}
   \label{cor:repaired}
   \cite[Theorems~1.2, 1.4, 9.9 and~9.14]{SS} and \cite[Corollary~1.5]{SS}
   hold for every standard flip with \(r=s+1\) and \(s\ge1\), in particular
   for every codimension-two blow-up.
-\end{corollary}
+\end{corollary}\uses{thm:assembled}\ReaderCites{SS}
 
 The mechanism behind Theorem~\ref{thm:normalization} is a single count, and
 it is worth saying where the natural first count goes wrong.  The numerator
@@ -152,7 +152,7 @@ hence a nontrivial mirror map, hence exactly the failure asserted in
 is the identity, and uniqueness of the \(J\)-slice of the cone converts cone
 membership into an identification.
 
-Theorem~\ref{thm:aperture} is not a strengthening but a correction of an
+\ReaderScope{passage:aperture-idea}{Correction of the aperture}Theorem~\ref{thm:aperture} is not a strengthening but a correction of an
 aperture.  The Meijer \(G\)-function of \cite[Lemma~7.4]{SS} has
 \(\nu=r-s\), and \cite[Theorem~A.1]{SS} --- Barnes' expansion in the form
 of Meijer \cite{Meijer} and Luke \cite{Luke} --- is valid on
@@ -168,7 +168,7 @@ separately, through \cite[Proposition~7.8]{SS} and
 sector, so the smaller sector still carries the expansion that
 \cite[Section~9]{SS} uses.  The last sentence of
 Theorem~\ref{thm:aperture} is not needed for that; it corrects the
-common-sector condition of \cite[Remark~1.6]{SS} at \(\nu=1\).
+common-sector condition of \cite[Remark~1.6]{SS} at \(\nu=1\).\ReaderScopeEnd
 
 What is not covered is the formal endpoint \((r,s)=(1,0)\), the rank-one
 projective bundle, where \(\PP(V)=Z\), \(X'=\varnothing\), and the point
