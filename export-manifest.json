@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b64fa4c14761302e83393aeda111c4b739d23ba9a05a48d248482462cea3fb5e",
+  "content_sha256": "c64e83eeebcd7ff170ba387c1df62b5dd02a2b0c05eef64e7568a3b616bea803",
   "excluded_path_count": 3,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -39,16 +39,10 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 727,
+      "bytes": 832,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [
-        {
-          "expected_count": 1,
-          "new": "TEXSHELL ?= nix develop .\\#manuscript --command",
-          "old": "TEXSHELL ?= nix develop ..\\#manuscript --command",
-          "reason": "the standalone repository carries its own pinned manuscript flake"
-        },
         {
           "expected_count": 1,
           "new": ".PHONY: all check manuscript warnings clean distclean",
@@ -75,25 +69,25 @@
         }
       ],
       "role": "support",
-      "sha256": "abe5c4ada0f9a963843a8790100bea6fd459e44dcd5256812f5b9dcd4005c0f5",
-      "source_blob": "029a4829e0be3fe2aaeccdfdd10f958b8ef6d649"
+      "sha256": "79b175c39bda74d2895c20c086b958a9cadbed73b7c9a48d2b915167d660d498",
+      "source_blob": "a1c16c5e22b5011a1c61a0f89dadb1d36534b4ed"
     },
     {
-      "bytes": 429,
+      "bytes": 386,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "f65938c090c1f0757494334fd84cd3b2e5da9e91cbf48d015f911cde5efac055",
+      "sha256": "7a14fe1f04bb32d2baca4c0075ce49904c16b2b89c9b9ca92faca1982d9d88f4",
       "source_blob": null
     },
     {
-      "bytes": 3504,
+      "bytes": 3502,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "621316379f820e6ea6da0d6d3e7c9adf205c4900cd8d693a64db70e455054956",
-      "source_blob": "49423525dee5590769c5df8636bb0ddaf173be73"
+      "sha256": "0b0145ed1707e61eb4e588f3db83b91438a1804f456e5359f6a1012afe992add",
+      "source_blob": "1c0a5c9900307237bbe46133fdf5015c69c2f03f"
     },
     {
       "bytes": 174364,
@@ -112,24 +106,6 @@
       "role": "manuscript-source",
       "sha256": "aabfdacab110fcf4fef600d5d4e4204d9f0cffbbd2cb2081fd80ae923ac9deb1",
       "source_blob": "2f42fb5cd44e689bebe122af747ef163167f8b73"
-    },
-    {
-      "bytes": 567,
-      "mode": "100644",
-      "path": "flake.lock",
-      "rewrites": [],
-      "role": "support",
-      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
-      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
-    },
-    {
-      "bytes": 661,
-      "mode": "100644",
-      "path": "flake.nix",
-      "rewrites": [],
-      "role": "support",
-      "sha256": "03177a6098a24d297669a17507c651c4ad4fc738f0f777c4a95c4f2016ee83c3",
-      "source_blob": "abe0168d481b1a087395128131103c31eeece9e3"
     },
     {
       "bytes": 915,
@@ -177,13 +153,13 @@
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
     },
     {
-      "bytes": 436,
+      "bytes": 530,
       "mode": "100644",
       "path": "release-history.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "bee4565255cc6e2a2d063e8704b451cab73aaaf17ddc431210a08b3aa03aa43d",
-      "source_blob": "88e8596db0f36e1ef100480e83f237247e238457"
+      "sha256": "909ddd1bffdd578dab3f76ef5d5716621c8b2a756e8de5c26d83f7e0a9a1b5cf",
+      "source_blob": "4453768c6df9c278a25ddb5d0faa2ddeb7d894b7"
     },
     {
       "bytes": 10967,
@@ -247,6 +223,24 @@
       "role": "figure",
       "sha256": "e018f0540b5f056885e3581c5d1ebfb986d2893b45e79b668a89b2faa8f57ae3",
       "source_blob": "87206d2e1fc6eb52a54b8dadd2cbd6eac59c505c"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "toolchain/flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 661,
+      "mode": "100644",
+      "path": "toolchain/flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "03177a6098a24d297669a17507c651c4ad4fc738f0f777c4a95c4f2016ee83c3",
+      "source_blob": "abe0168d481b1a087395128131103c31eeece9e3"
     }
   ],
   "github": "tavisrudd/discrepancy-one-flips",

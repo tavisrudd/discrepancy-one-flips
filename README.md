@@ -52,7 +52,7 @@ make check
 
 This rebuilds the manuscript with `latexmk` and fails on any LaTeX warning
 or overfull box.  The toolchain is pinned by the flake
-in this directory; `make` calls it through `nix develop`.  There is no
+in `toolchain/`; `make` calls it through `nix develop`.  There is no
 computational or formal artifact: every claim in the note is proved in the
 text.
 
